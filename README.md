@@ -18,3 +18,18 @@ $ conda create -n mini-rag
 ```bash 
 $ conda activate mini-rag
 ```
+
+## Installation 
+
+### Install the required packages
+
+```bash
+$ pip install -r requirements.txt
+```
+### Setup the environment variables
+Copy the trackable .env.example file into another one named .env that is untracked by .gitignore
+
+```bash
+$ c .env.example .env
+```
+Set your environment variables in the `.env` file. Like the `OPENAI_API_KEY` value.
