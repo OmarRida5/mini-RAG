@@ -33,3 +33,10 @@ Copy the trackable .env.example file into another one named .env that is untrack
 $ c .env.example .env
 ```
 Set your environment variables in the `.env` file. Like the `OPENAI_API_KEY` value.
+
+## Run the FastAPI server
+
+```bash
+$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
+```
+Download the Postman collection from [/assets/mini-RAG-app.postman_collection.json](/assets/mini-RAG-app.postman_collection.json)
