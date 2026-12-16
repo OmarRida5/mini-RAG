@@ -1,6 +1,7 @@
 from fastapi import FastAPI
-app = FastAPI()
+from dotenv import load_dotenv
+from routes import base
 
-@app.get("/welcome")
-def welcome():
-    return {"message": "Welcome to the FastAPI application!"}  
+app = FastAPI()
+load_dotenv(".env")  # Load environment variables from .env file
+app.include_router(base.base_router)  # Include the base router for API endpoints
