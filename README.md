@@ -36,6 +36,11 @@ Set your environment variables in the `.env` file. Like the `OPENAI_API_KEY` val
 
 ## Run the FastAPI server
 
+Navigate to the src folder
+```bash
+$ cd src
+```
+Then run this command to open up the server.
 ```bash
 $ uvicorn main:app --reload --host 0.0.0.0 --port 5000
 ```
